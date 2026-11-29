@@ -25,3 +25,23 @@ Componentes & 3 \\
 \hline
 \end{tabular}
 \end{table}
+
+
+\subsection{Efecto del umbral de STRING}
+
+Para comparar las redes obtenidas con distintos umbrales de puntuación, se analizaron los valores 400, 700, 800 y 900. Entre los umbrales 400 y 900, el número de nodos pasó de 49 a 28 y el de aristas de 380 a 71; el número de componentes pasó de 1 a 4 (Tabla~\ref{tab:umbrales}).
+
+\begin{table}[h!]
+\caption{Propiedades de la red obtenida con distintos umbrales de puntuación de STRING.}
+\label{tab:umbrales}
+\begin{tabular}{rrrrrr}
+\hline
+Umbral & Nodos & Aristas & Grado medio & Componentes & Comp. mayor \\
+\hline
+400 & 49 & 380 & 15,51 & 1 & 49 \\
+700 & 38 & 169 & 8,89 & 2 & 36 \\
+800 & 37 & 119 & 6,43 & 3 & 32 \\
+900 & 28 & 71 & 5,07 & 4 & 16 \\
+\hline
+\end{tabular}
+\end{table}
