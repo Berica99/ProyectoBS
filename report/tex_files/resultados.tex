@@ -1,3 +1,27 @@
-
 \section{Resultados}
-El HP con nombre Cone/cone-rod dystrophy y código HP:0000548 tiene 55 genes que, al mapearlos en la red de STRING \cite{Szklarczyk2023} con un umbral de corte superior a 900, quedan 46 nodos y 142 conexiones. La red resultante tiene una transitividad de 0,7888446.
+
+\subsection{Construcción de la red de interacción}
+
+Para construir la red de interacción asociada al término HP:0000548 (Cone/cone-rod dystrophy), 
+se mapearon en STRING los 55 genes asociados y se aplicó un umbral de puntuación de 800. De ellos, 
+54 se mapearon en STRING y 17 no presentaron interacciones con otros genes. La red obtenida 
+quedó formada por 37 nodos y 119 aristas, con un grado medio de 6,43, una densidad de 0,179 y 
+3 componentes (Tabla~\ref{tab:control}).
+
+\begin{table}[h!]
+\caption{Genes y propiedades básicas de la red (STRING 12.5, umbral 800).}
+\label{tab:control}
+\begin{tabular}{lr}
+\hline
+Métrica & Valor \\
+\hline
+Genes asociados a HP:0000548 & 55 \\
+Genes mapeados en STRING & 54 \\
+Nodos de la red & 37 \\
+Aristas de la red & 119 \\
+Grado medio & 6,43 \\
+Densidad & 0,179 \\
+Componentes & 3 \\
+\hline
+\end{tabular}
+\end{table}
