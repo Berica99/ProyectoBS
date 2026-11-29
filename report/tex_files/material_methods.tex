@@ -6,4 +6,10 @@ Los genes asociados al término HP:0000548 se descargaron de la API de HPO
 \texttt{httr} y \texttt{jsonlite} el 10 de noviembre de 2026 \cite{kohler2021}.
 Se comprobó que no hubiera símbolos de genes repetidos ni vacíos.
 
-
+\subsection{Construcción de la red de interacción}
+Los símbolos de los genes se mapearon a identificadores de STRING (versión 12.5,
+\textit{Homo sapiens}, taxón 9606) con el paquete \texttt{STRINGdb}, y se recuperaron
+las interacciones entre ellos con una puntuación combinada $\geq 800$ (alta confianza)
+\cite{szklarczyk2023}. Se eliminaron las interacciones duplicadas. Para valorar el efecto
+del umbral, la red se construyó también con umbrales de 400, 700 y 900, manteniendo fijos
+el resto de parámetros.
