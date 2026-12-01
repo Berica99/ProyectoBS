@@ -13,3 +13,12 @@ las interacciones entre ellos con una puntuación combinada $\geq 800$ (alta con
 \cite{szklarczyk2023}. Se eliminaron las interacciones duplicadas. Para valorar el efecto
 del umbral, la red se construyó también con umbrales de 400, 700 y 900, manteniendo fijos
 el resto de parámetros.
+
+\subsection{Análisis topológico}
+La red se analizó como un grafo no dirigido con el paquete \texttt{igraph}
+\cite{csardi2006}. Se calcularon el número de nodos y aristas, el grado medio, la densidad,
+el número de componentes, la transitividad global y el clustering medio, la longitud media
+de camino y el diámetro (en la componente mayor) y la asortatividad de grado. Para cada gen
+se calcularon el grado, la intermediación normalizada, la centralidad armónica y el
+coeficiente de clustering local. Se usó la centralidad armónica en lugar de la cercanía
+porque la red tiene varias componentes.
