@@ -40,3 +40,13 @@ se hizo con los 55 genes del fenotipo frente al genoma anotado y, como variante,
 todos los genes con anotación en HPO. Los términos redundantes se eliminaron con
 \texttt{simplify}. El ORA por comunidad se hizo con las comunidades de al menos 5 genes,
 usando como fondo los genes de la red.
+
+\subsection{Reproducibilidad}
+Todo el análisis se implementó en R y se encuentra disponible en el repositorio de GitHub
+\texttt{https://github.com/Berica99/ProyectoBS%7D. El script \texttt{code/setup.sh} instala
+todas las dependencias en una carpeta local del proyecto, sin necesidad de permisos de
+administrador, y el script \texttt{code/launch.sh} ejecuta el análisis completo a partir del
+identificador del término HPO (\texttt{./code/launch.sh HP:0000548}). Todos los archivos
+generados (tablas y figuras) se guardaron en la carpeta \texttt{results}. Se fijaron la versión
+de STRING (12.5) y la semilla de los procesos aleatorios (\texttt{set.seed(123)}) para que los
+resultados fueran reproducibles.
