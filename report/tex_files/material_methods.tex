@@ -22,3 +22,12 @@ de camino y el diámetro (en la componente mayor) y la asortatividad de grado. P
 se calcularon el grado, la intermediación normalizada, la centralidad armónica y el
 coeficiente de clustering local. Se usó la centralidad armónica en lugar de la cercanía
 porque la red tiene varias componentes.
+
+\subsection{Detección de comunidades}
+Las comunidades se detectaron con el algoritmo de Louvain \cite{blondel2008} fijando la
+semilla (\texttt{set.seed(123)}). La partición se comparó con las de Walktrap, Fast Greedy
+y Leiden mediante la modularidad y la información mutua normalizada (NMI). Para evaluar si
+la modularidad era mayor de lo esperable por azar, se comparó con la de 100 redes aleatorias
+del mismo número de nodos y aristas.
+
+
