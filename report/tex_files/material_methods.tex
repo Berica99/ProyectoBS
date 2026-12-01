@@ -31,3 +31,12 @@ la modularidad era mayor de lo esperable por azar, se comparó con la de 100 red
 del mismo número de nodos y aristas.
 
 
+\subsection{Análisis de enriquecimiento funcional}
+Se realizó un análisis de sobrerrepresentación (ORA) de términos de Gene Ontology, ontología
+de procesos biológicos \cite{go2023}, con la función \texttt{enrichGO} del paquete
+\texttt{clusterProfiler} \cite{wu2021}. Los p-valores se corrigieron por el método de
+Benjamini-Hochberg \cite{benjamini1995} (p ajustado $< 0{,}05$; q $< 0{,}2$). El ORA global
+se hizo con los 55 genes del fenotipo frente al genoma anotado y, como variante, frente a
+todos los genes con anotación en HPO. Los términos redundantes se eliminaron con
+\texttt{simplify}. El ORA por comunidad se hizo con las comunidades de al menos 5 genes,
+usando como fondo los genes de la red.
