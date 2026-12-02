@@ -139,3 +139,15 @@ Leiden & 4 & 0,321 & 1,000 \\
 \caption{Comunidades detectadas mediante el algoritmo de Louvain en la red obtenida con el umbral 800. Los colores distinguen las comunidades.}
 \label{fig:louvain}
 \end{figure}
+
+
+\subsection{Modularidad frente a redes aleatorias}
+
+La modularidad de la red real fue 0,321, superior a la media de 0,28 obtenida en 100 redes aleatorias con el mismo número de nodos y aristas. Solo 2 de las 100 redes aleatorias alcanzaron una modularidad igual o superior a la observada en la red real (Figura~\ref{fig:modularidad_aleatorias}). Por tanto, la estructura comunitaria de la red real fue más marcada que la de la mayoría de las redes aleatorias evaluadas.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.8\textwidth]{../results/modularidad_vs_aleatorias.pdf}
+\caption{Modularidad obtenida en 100 redes aleatorias con el mismo número de nodos y aristas que la red real. La línea roja indica la modularidad de la red real (Q = 0,321).}
+\label{fig:modularidad_aleatorias}
+\end{figure}
