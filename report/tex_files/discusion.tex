@@ -8,30 +8,36 @@ uno relacionado con los cilios y otro con la fototransducción.
 Viendo la arquitectura de los dos módulos,  el núcleo ciliar denso y asortativo es la firma de un complejo proteico (BBSome) \cite{nachury2007}; 
 el módulo de fototransducción tiene forma de estrella, propia de una vía organizada alrededor de pocos genes (GUCY2D, AIPL1).
 
-CEP290 es una proteína de la zona de transición ciliar cuyas mutaciones causan amaurosis congénita de Leber y ciliopatías sindrómicas 
-\cite{denhollander2006}; RPGRIP1 está en el cilio conector. Que sean los puentes de la red
-refleja que el segmento externo del fotorreceptor es un cilio modificado \cite{wheway2014}.
+El análisis de centralidad mostró que CEP290 era el principal punto de conexión entre ambos
+módulos. Este resultado es coherente con su función: CEP290 se localiza en la zona de transición
+del cilio y sus mutaciones causan tanto amaurosis congénita de Leber como ciliopatías
+sindrómicas \cite{denhollander2006}. RPGRIP1, otro de los genes con mayor intermediación, también
+forma parte del cilio conector del fotorreceptor \cite{wheway2014}. Que los genes situados en la
+frontera entre los módulos sean proteínas de esta región es coherente con que el segmento externo
+del fotorreceptor sea un cilio modificado \cite{wheway2014}.
 
-La coincidencias literarias sobre ciliopatías y retina y diferencias como la
-asortatividad positiva, poco habitual en redes PPI. Los términos de adipogénesis, leptina 
-y lateralidad se deben a los genes BBS: el síndrome de Bardet-Biedl es una ciliopatía
-sistémica. El término HPO mezcla distrofias aisladas y sindrómicas.
+Estos resultados coinciden con la literatura que relaciona las ciliopatías con la degeneración de
+la retina \cite{wheway2014,forsythe2013}. En cambio, la red mostró una asortatividad de grado
+positiva, mientras que las redes PPI suelen ser disasortativas, es decir, sus nodos más conectados
+tienden a unirse a nodos poco conectados \cite{maslov2002}. Esta diferencia puede explicarse por el
+peso del BBSome, un complejo en el que casi todas las proteínas interaccionan entre sí
+\cite{nachury2007}. El enriquecimiento en términos ajenos a la retina, como la diferenciación de
+adipocitos, se debe a los genes \textit{BBS} y concuerda con la obesidad característica del
+síndrome de Bardet-Biedl, una ciliopatía sistémica \cite{forsythe2013}. Esto indica que el término
+HP:0000548 reúne tanto genes de distrofias aisladas como genes de síndromes que afectan a varios
+órganos.
 
+Este estudio presenta varias limitaciones. La red es pequeña (37 nodos) y está formada solo por
+genes ya asociados al fenotipo, por lo que no permite identificar genes candidatos nuevos. Los
+resultados dependen del umbral de STRING, aunque la estructura en dos módulos se mantuvo entre los
+umbrales 700 y 800. El análisis de enriquecimiento por comunidad usó como fondo la propia red, lo
+que reduce su potencia estadística y puede explicar que la comunidad 2 no mostrara términos
+significativos. Además, el modelo nulo no conservó la distribución de grado de la red real, por lo
+que la comparación de la modularidad es menos exigente. Por último, el archivo
+\texttt{genes\_to\_phenotype.txt} se descarga en cada ejecución, de modo que el enriquecimiento con
+fondo HPO podría variar con futuras versiones de HPO.
 
-Las limitaciones que afectan a la interpretación de los resultados son:
-
-\begin{itemize}
-    \item La red pequeña de 37 nodos y formada por genes ya conocidos.
-    \item Dependencia del umbral de STRING aunque la estructura se mantuvo entre 700 y 800.
-    \item El fondo del ORA por comunidad limita su potencia.
-    \item El modelo nulo no conserva la distribución de grado.
-\end{itemize}
-
-
-Otras limitaciones que podemos enfrentar son a la hora de añadir genes vecinos de STRING u otras bases de datos
-(BioGRID, IntAct), explorar la resolución de Louvain/Leiden, usar KEGG o Reactome, un modelo
-nulo que conserve el grado, integrar datos de expresión en retina.
-
-
-
-
+En el futuro, estas limitaciones podrían abordarse añadiendo a la red genes vecinos procedentes de
+STRING u otras bases de datos como BioGRID o IntAct, utilizando un modelo nulo que conserve la
+distribución de grado, explorando la resolución de los algoritmos Louvain y Leiden, ampliando el
+enriquecimiento a KEGG o Reactome e integrando datos de expresión génica en la retina.
