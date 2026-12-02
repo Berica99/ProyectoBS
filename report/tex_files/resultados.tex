@@ -112,3 +112,30 @@ BBS7 & 15 & 0,029 & 0,577 & 0,714 \\
 \hline
 \end{tabular}
 \end{table}
+
+
+\subsection{Detección de comunidades}
+
+Louvain identificó cuatro comunidades. Fast Greedy y Leiden obtuvieron la misma partición que Louvain, con una modularidad de 0,321 y un NMI de 1. Walktrap también identificó cuatro comunidades, aunque su partición coincidió menos con la de Louvain (NMI = 0,761) y presentó una modularidad menor (0,281) (Tabla~\ref{tab:metodos_comunidades}). La Figura~\ref{fig:louvain} muestra las comunidades detectadas por Louvain.
+
+\begin{table}[h!]
+\caption{Comparación de los algoritmos de detección de comunidades en la red (umbral 800).}
+\label{tab:metodos_comunidades}
+\begin{tabular}{lrrr}
+\hline
+Método & Comunidades & Modularidad & NMI frente a Louvain \\
+\hline
+Louvain & 4 & 0,321 & 1,000 \\
+Walktrap & 4 & 0,281 & 0,761 \\
+Fast Greedy & 4 & 0,321 & 1,000 \\
+Leiden & 4 & 0,321 & 1,000 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.8\textwidth]{../results/network_louvain.pdf}
+\caption{Comunidades detectadas mediante el algoritmo de Louvain en la red obtenida con el umbral 800. Los colores distinguen las comunidades.}
+\label{fig:louvain}
+\end{figure}
