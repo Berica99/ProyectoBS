@@ -1,64 +1,63 @@
 \section{Introducción}
 
-
-Las distrofias de conos y de conos-bastones son enfermedades hereditarias de la retina
-en las que degeneran primero los conos, los fotorreceptores responsables de la visión
-central y del color, y después los bastones \cite{hamel2007}. 
-Estas distrofias se manifiestan con pérdida progresiva de agudeza visual, fotofobia y 
-alteración de la visión de los colores, y pueden aparecer de forma aislada o formar 
-parte de síndromes que afectan a otros órganos. 
-En la Human Phenotype Ontology (HPO), que es un vocabulario estructurado de anomalías fenotípicas humanas
-con genes asociados a cada término \cite{robinson2010,kohler2021}, el fenotipo asociado a esta distrofia
-corresponde al término HP:0000548 (\textit{Cone/cone-rod dystrophy}).
-
-
-Las distrofias de conos y conos-bastones tienen una prevalencia aproximada de 1 caso por cada
-40.000 personas \cite{hamel2007} y, en conjunto con el resto de distrofias hereditarias de la
+Las distrofias de conos y de conos-bastones son enfermedades hereditarias de la retina en las que
+degeneran primero los conos, que son los fotorreceptores responsables de la visión central y del color, y
+después los bastones. Se manifiestan con pérdida progresiva de agudeza visual, fotofobia y
+alteración de la visión de los colores, pueden aparecer de forma aislada o formar parte de
+síndromes que afectan a otros órganos, y tienen una prevalencia aproximada de 1 caso por cada
+40.000 personas \cite{hamel2007}. En conjunto con el resto de distrofias hereditarias de la
 retina, constituyen una de las principales causas de ceguera en adultos en edad laboral
-\cite{liew2014}. La pérdida de visión suele comenzar en la infancia o en la adolescencia y es
-progresiva, y en la mayoría de los casos no existe un tratamiento que la detenga, por lo que el
-diagnóstico genético y la comprensión de los mecanismos moleculares implicados son
-fundamentales. Elegimos este fenotipo porque reúne un número de genes adecuado para un análisis
-de redes y porque incluye tanto formas aisladas de la enfermedad como formas asociadas a
-síndromes que afectan a otros órganos, lo que permite explorar si comparten mecanismos comunes.
+\cite{liew2014}, y en la mayoría de los casos no existe un tratamiento que detenga la pérdida de
+visión. En la Human Phenotype Ontology (HPO), un vocabulario estructurado de anomalías fenotípicas
+humanas con genes asociados a cada término \cite{robinson2010,kohler2021}, este fenotipo
+corresponde al término HP:0000548 (\textit{Cone/cone-rod dystrophy}). Este fenotipo se eligió
+porque reúne un número de genes adecuado para un análisis de redes e incluye tanto formas
+aisladas de la enfermedad como formas sindrómicas, lo que permite explorar si comparten
+mecanismos comunes.
 
-
-Se han descrito numerosos genes asociados a las distrofias de conos y conos-bastones, lo que
-refleja una gran heterogeneidad genética \cite{hamel2007}. Muchos de estos genes pueden
-agruparse en dos categorías funcionales: los que codifican proteínas del cilio y los que
-codifican proteínas de la fototransducción, el proceso por el que los conos convierten la luz
-en una señal eléctrica \cite{hamel2007}.
-
-
-Los genes ciliares son esenciales para la retina ya que el segmento externo de los
-fotorreceptores, donde se capta la luz, es un cilio primario muy especializado
-\cite{wheway2014}. Por ello, los defectos en proteínas ciliares, que causan las enfermedades
-conocidas como ciliopatías, suelen provocar degeneración de la retina. Un ejemplo es la
-amaurosis congénita de Leber, una distrofia de retina grave y de inicio temprano cuya causa
-genética más frecuente son las mutaciones en el gen \textit{CEP290}, que codifica una proteína
-de la base del cilio \cite{denhollander2006}. Otro ejemplo es el síndrome de Bardet-Biedl, en
-el que la degeneración de la retina se acompaña de obesidad, polidactilia, alteraciones renales
-e hipogonadismo \cite{forsythe2013}. Varias de las proteínas codificadas por los genes
-causantes de este síndrome (los genes \textit{BBS}) forman un complejo llamado BBSome, que
-transporta proteínas hacia la membrana del cilio \cite{nachury2007}.
-
+Se han descrito numerosos genes asociados a estas distrofias, lo que refleja una gran
+heterogeneidad genética. Muchos de ellos pueden agruparse en dos categorías funcionales: los que
+codifican proteínas del cilio y los que codifican proteínas de la fototransducción, que es el proceso
+por el que los conos convierten la luz en una señal eléctrica \cite{hamel2007}. Los genes
+ciliares son esenciales para la retina porque el segmento externo de los fotorreceptores, donde se
+capta la luz, es un cilio primario muy especializado \cite{wheway2014}; por ello, los defectos en
+proteínas ciliares, que causan las enfermedades conocidas como ciliopatías, suelen provocar
+degeneración de la retina. Un ejemplo es la amaurosis congénita de Leber, una distrofia de retina
+grave y de inicio temprano cuya causa genética más frecuente son las mutaciones en \textit{CEP290},
+un gen que codifica una proteína de la base del cilio \cite{denhollander2006}. Otro ejemplo es el
+síndrome de Bardet-Biedl, en el que la degeneración de la retina se acompaña de obesidad,
+polidactilia, alteraciones renales e hipogonadismo \cite{forsythe2013}; varias de las proteínas
+codificadas por los genes causantes de este síndrome (los genes \textit{BBS}) forman un complejo
+llamado BBSome, que transporta proteínas hacia la membrana del cilio \cite{nachury2007}.
 
 Entre los genes de la fototransducción se encuentran \textit{GUCY2D} y \textit{GUCA1A}, que
-codifican la guanilato ciclasa de la retina y su proteína activadora y además regulan la recuperación
-de la señal tras el estímulo luminoso; y \textit{PDE6C}, que codifica la fosfodiesterasa
-específica de los conos \cite{hamel2007}. Las mutaciones en estos genes alteran la respuesta de
-los conos a la luz y causan distrofias que afectan principalmente a la visión central y del
-color \cite{hamel2007}.
+codifican, respectivamente, la guanilato ciclasa de la retina y su proteína activadora, dos
+proteínas que regulan la recuperación de la señal tras el estímulo luminoso, y \textit{PDE6C}, que
+codifica la fosfodiesterasa específica de los conos. Las mutaciones en estos genes alteran la
+respuesta de los conos a la luz y causan distrofias que afectan principalmente a la visión central
+y del color \cite{hamel2007}.
 
+Las proteínas no actúan de forma aislada, sino que interaccionan entre sí formando complejos y
+rutas. Las redes de interacción proteína-proteína (PPI), como las que proporciona la base de datos
+STRING \cite{szklarczyk2023}, permiten estudiar estas interacciones en conjunto. Se ha observado
+que los genes asociados a una misma enfermedad tienden a agruparse en regiones concretas de la
+red, denominadas módulos \cite{barabasi2011}, cuya función puede determinarse mediante análisis
+de enriquecimiento funcional \cite{go2023,wu2021}. Sin embargo, se desconoce cómo se organizan en
+la red de interacciones los genes asociados a HP:0000548 y si los dos grupos funcionales descritos
+forman módulos diferenciados o están conectados entre sí. La hipótesis de este trabajo es que los
+genes asociados a este fenotipo se organizan en módulos de interacción molecular relacionados con
+procesos biológicos específicos.
 
-Sin embargo, las proteínas no actúan de forma aislada, sino que interaccionan entre sí formando
-complejos y rutas. La biología de sistemas estudia estas interacciones en conjunto mediante redes
-de interacción proteína-proteína (PPI), en las que cada nodo es una proteína y cada arista, una
-interacción entre dos de ellas. Bases de datos como STRING reúnen interacciones procedentes de
-experimentos, de bases de datos curadas y de predicciones computacionales, y asignan a cada una
-una puntuación de confianza \cite{szklarczyk2023}. Se ha observado que los genes asociados a una
-misma enfermedad tienden a interaccionar entre sí y a agruparse en regiones concretas de la red,
-denominadas módulos \cite{barabasi2011}. Analizar la estructura de la red de los genes de un
-fenotipo permite identificar estos módulos y los genes que ocupan posiciones centrales en ellos,
-y el análisis de enriquecimiento funcional permite asociar cada módulo con los procesos
-biológicos en los que participa \cite{go2023,wu2021}.
+\subsection{Objetivos}
+El objetivo general de este trabajo es caracterizar la red de interacciones proteína-proteína de
+los genes asociados al fenotipo HP:0000548 para identificar los módulos funcionales que la
+componen. Los objetivos específicos son:
+\begin{enumerate}
+\item Construir la red PPI de los genes asociados a HP:0000548 a partir de STRING y evaluar el
+efecto del umbral de confianza.
+\item Caracterizar las propiedades topológicas de la red mediante métricas globales y de
+centralidad.
+\item Identificar las comunidades de la red y evaluar su robustez frente a distintos algoritmos y
+frente a redes aleatorias.
+\item Determinar los procesos biológicos enriquecidos en el conjunto de genes y en cada comunidad.
+\end{enumerate}
