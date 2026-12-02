@@ -50,3 +50,32 @@ identificador del término HPO (\texttt{./code/launch.sh HP:0000548}). Todos los
 generados (tablas y figuras) se guardaron en la carpeta \texttt{results}. Se fijaron la versión
 de STRING (12.5) y la semilla de los procesos aleatorios (\texttt{set.seed(123)}) para que los
 resultados fueran reproducibles.
+
+\subsection{Software y versiones}
+El análisis se realizó en R (versión 4.6.2), utilizando los paquetes base de R (\texttt{stats},
+\texttt{utils}, \texttt{graphics} y \texttt{grDevices}) y los paquetes de CRAN y Bioconductor
+(versión 3.23) que se indican en la Tabla~\ref{tab:software}. Se utilizaron la versión 12.5 de
+STRING, las anotaciones de HPO consultadas el 10 de noviembre de 2026 y el archivo
+\texttt{genes_to_phenotype.txt} de HPO descargado el X de X de 2026.
+
+\begin{table}[h!]
+\caption{Software y paquetes utilizados.}
+\label{tab:software}
+\begin{tabular}{llll}
+\hline
+Software & Versión & Repositorio & Uso \
+\hline
+R & 4.6.2 & -- & Entorno de análisis \
+httr & 1.4.9 & CRAN & Consulta a la API de HPO \
+jsonlite & 2.0.0 & CRAN & Lectura de la respuesta JSON \
+BiocManager & 1.30.27 & CRAN & Instalación de paquetes de Bioconductor \
+igraph & 2.3.4 & CRAN & Análisis de la red y comunidades \
+ggplot2 & 4.0.3 & CRAN & Representación gráfica \
+STRINGdb & 2.24.3 & Bioconductor & Red de interacciones (STRING 12.5) \
+clusterProfiler & 4.20.3 & Bioconductor & Enriquecimiento funcional (ORA) \
+org.Hs.eg.db & 3.23.1 & Bioconductor & Anotación de genes humanos \
+GO.db & 3.23.1 & Bioconductor & Ontología Gene Ontology \
+enrichplot & 1.32.1 & Bioconductor & Gráficos de enriquecimiento \
+\hline
+\end{tabular}
+\end{table}
