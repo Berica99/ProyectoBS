@@ -2,10 +2,11 @@
 
 \subsection{Construcción de la red de interacción}
 
-Para construir la red de interacción asociada al término HP:0000548 (Cone/cone-rod dystrophy), se mapearon en 
-STRING los 55 genes asociados y se aplicó un umbral de puntuación de 800. De ellos, 54 se mapearon en STRING y 
-17 no presentaron interacciones con otros genes. La red obtenida  quedó formada por 37 nodos y 119 aristas, con 
-un grado medio de 6,43, una densidad de 0,179 y 3 componentes (Tabla~\ref{tab:control}).
+Para construir la red de interacción asociada al término HP:0000548 (\textit{Cone/cone-rod dystrophy}),
+se buscaron en STRING los 55 genes asociados al término, de los que 54 se mapearon correctamente.
+Con un umbral de puntuación de 800, 17 de ellos no presentaron interacciones con otros genes, por
+lo que la red quedó formada por 37 nodos y 119 aristas, con un grado medio de 6,43, una densidad de
+0,179 y 3 componentes (Tabla~\ref{tab:control}).
 
 \begin{table}[h!]
 \caption{Genes y propiedades básicas de la red (STRING 12.5, umbral 800).}
@@ -94,10 +95,9 @@ BBS4, BBS5, BBS7, BBS9, BBS10, BBS12, TTC8, MKS1, BBIP1 y CEP290.
 
 \subsection{Genes con mayor centralidad}
 
-CEP290 presentó la mayor intermediación normalizada (0,401), seguido de AIPL1 (0,209), GUCY2D (0,185) y RPGRIP1 
-(0,124). Aunque CEP290, BBS2 y BBS7 tienen el mismo grado (15), la intermediación de BBS2 y BBS7 fue mucho menor 
-(0,029). Esto muestra que el grado y la intermediación reflejan aspectos distintos de la posición de los genes 
-en la red (Tabla~\ref{tab:centralidad}).
+CEP290 presentó la mayor intermediación normalizada (0,401), seguido de AIPL1 (0,209), GUCY2D
+(0,185) y RPGRIP1 (0,124) (Tabla~\ref{tab:centralidad}). Aunque CEP290, BBS2 y BBS7 tienen el
+mismo grado (15), la intermediación de BBS2 y BBS7 fue mucho menor (0,029).
 
 \begin{table}[h!]
 \caption{Diez genes con mayor intermediación normalizada en la red (umbral 800).}
@@ -123,10 +123,11 @@ BBS7 & 15 & 0,029 & 0,577 & 0,714 \\
 
 \subsection{Detección de comunidades}
 
-Louvain identificó cuatro comunidades. Fast Greedy y Leiden obtuvieron la misma partición que Louvain, con una 
-modularidad de 0,321 y un NMI de 1. Walktrap también identificó cuatro comunidades, aunque su partición coincidió
- menos con la de Louvain (NMI = 0,761) y presentó una modularidad menor (0,281) (Tabla~\ref{tab:metodos_comunidades}). 
- La Figura~\ref{fig:louvain} muestra las comunidades detectadas por Louvain.
+Louvain identificó cuatro comunidades, con 16, 16, 2 y 3 genes, respectivamente. Fast Greedy y
+Leiden obtuvieron la misma partición que Louvain, con una modularidad de 0,321 y un NMI de 1.
+Walktrap también identificó cuatro comunidades, aunque su partición coincidió menos con la de
+Louvain (NMI = 0,761) y presentó una modularidad menor (0,281) (Tabla~\ref{tab:metodos_comunidades}).
+La Figura~\ref{fig:louvain} muestra las comunidades detectadas por Louvain.
 
 \begin{table}[h!]
 \caption{Comparación de los algoritmos de detección de comunidades en la red (umbral 800).}
@@ -186,12 +187,9 @@ diez términos representados tras reducir la redundancia (Figura~\ref{fig:go_glo
 
 \subsection{Enriquecimiento funcional por comunidad}
 
-La comunidad 1 presentó enriquecimiento en términos relacionados con los cilios, como \textit{cilium assembly} y 
-\textit{cilium organization} (14 de 16 genes; $p_{\mathrm{ajustado}} = 0,0045$). El término con menor valor de 
-p ajustado fue \textit{fat cell differentiation} (10 de 16; $p_{\mathrm{ajustado}} = 0,0013$), asociado en este 
-conjunto a genes de la familia BBS. En la comunidad 2, de 16 genes, ningún término de procesos biológicos 
-alcanzó significación. Las comunidades 3 y 4, con 2 y 3 genes, respectivamente, no se analizaron porque no 
-alcanzaban el tamaño mínimo establecido.
-
-En conjunto, estos resultados funcionales aportan contexto para discutir la relación entre los genes ciliares y 
-los procesos de visión observados en el análisis global.
+El análisis de procesos biológicos de GO identificó términos relacionados principalmente con la visión y los
+cilios. Entre los términos más significativos destacaron \textit{visual perception} (22 de 55 genes) y
+\textit{cilium assembly} (26 de 55), ambos con un valor de p ajustado de $4{,}50 \times 10^{-27}$. También se
+enriquecieron \textit{cilium organization} (26 de 55; $p_{\mathrm{ajustado}} = 2{,}28 \times 10^{-26}$) y
+\textit{retina homeostasis} (8 de 55; $p_{\mathrm{ajustado}} = 6{,}89 \times 10^{-11}$). El dotplot muestra los
+diez términos representados tras reducir la redundancia (Figura~\ref{fig:go_global}).
